@@ -88,6 +88,7 @@
 // exmaplem login logout
 import React from "react";
 import { useState } from "react";
+import Button from "./addbutton";
 
 function App(){
 
@@ -100,7 +101,9 @@ const [currentstatus,setCurrentstatus]=useState(false)
 <div>
 
   <button onClick={()=> setCurrentstatus(!currentstatus)}>{currentstatus ? "logout":"login"}  </button>
+  <Button/>
 </div>
+
   )
 }
 export default App
